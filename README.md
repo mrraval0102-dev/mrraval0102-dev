@@ -14,6 +14,6 @@ Hi, I'm Jaimin 👋<br><br>I'm a passionate software developer and BCA student f
 
 
 ---
-[![](https://komarev.com/ghpvc/?username=mrraval0102-dev&icon=0&color=1)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
